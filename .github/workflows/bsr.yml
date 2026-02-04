@@ -1,0 +1,22 @@
+name: Python Test
+on:[push]
+jobs:
+
+ test:
+ 
+  runs-on: ubuntu-latest
+  
+  steps:
+  - name: Checkout code
+  - uses: actions/Checkoutcode@v4
+  
+  -name: Set up Python
+  -uses: actions/set up-Python
+  
+  with:
+   python version:"3.10"
+   
+   -name: Run Test
+   - uses: python add.Python
+   
+  
